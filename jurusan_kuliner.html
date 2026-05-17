@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>SMK DIGITAL</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <style>
+
+.logo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+
+
+
+    body {
+      background: #f5f6f8;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      background: #1e293b;
+    }
+
+    .navbar a {
+      color: white !important;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(37,99,235,0.7)),
+      url('https://i.pinimg.com/736x/49/75/74/49757460e6e0e5e7f750c26b3bd4483f.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 90px 20px;
+      animation: fadeIn 1.5s;
+    }
+
+    .card-custom {
+      border-radius: 15px;
+      transition: 0.3s;
+      animation: fadeUp 1s;
+    }
+
+    .card-custom:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .sidebar {
+      border-radius: 15px;
+      animation: fadeUp 1.2s;
+    }
+
+    .progress-bar {
+      background: linear-gradient(90deg, #2563eb, #60a5fa);
+    }
+
+    .badge-custom {
+      background: #2563eb;
+      color: white;
+      font-size: 12px;
+      border-radius: 10px;
+      padding: 4px 10px;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes fadeUp {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    footer {
+      background: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+
+    .dropdown-menu {
+  background-color: #1e293b;
+  border: none;
+}
+
+.dropdown-menu .dropdown-item {
+  color: white;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #2563eb;
+  color: white;
+}
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+   <a class="navbar-brand d-flex align-items-center text-white fw-bold">
+  <img src="data:image/webp;base64,UklGRtYWAABXRUJQVlA4IMoWAACQTgCdASqMALQAPpk+mUgloyKhMXRdYLATCWwAyQ4s255vfnPyA9pW0f378VcYbYHnAc/+cj/Tf8P++e6H9R/8X+ifAH+m363ddT9xfUP+0P7n+8t/xf2M933+i9QT+5f77rRv269hz9ePTi/dz4XP6z/zv3N9rr//5y//je2X/T+IfmD+JSeDjf5f+Jc8XYr8ZNQL8l/lG7ogA/Mv7R/1fUf+p8zf6X1AOA39S9gP9G+hz/2/7jzxfU3/q/2HwHfzX+0/9b12fYV+3fskfqd/5nU2XBvm9bbP45WpXhe7eLX6rSCM7/bDQGLVTIOfuI7pkD84Q/MDi7J+a2GBz+JVz/LxuFlkB19omBVnNhxE4Ty09/hnpQZF5z+qBNHkyJfMUIy+6XHqdLPRGd/ITzBk8YH4un3qXOJ43syOWrUGzQD+5dhBxCzD69oFZCPBNr0QVq9Wl+8mPjy2f8wH/0KdpWlplm+4Y5K9B7vxNsjv/zrN4zCI1F/IXYfomLc3W2wx5tBj/mhzX7ETwiBfi8rrTf+zNaMADNGb+NWr+qcHfwRVBJdKmx2tPOwobT86JksRcx6sF3D7FXBIa+PgAL+ejbS1oOiRcWoWxtx9Lys2egZIXGSrl4BW6Ol0CEFPzQtrWZc5OnF/oS3zrdms0ipcgoPDGjEt4ZoBV+effw3M2BPnAl32U9irPBmA34IcRFARTkMVdSvPDZr2B4QFUn4FaEXL+Fl/1enocd78+og3PrOb74t1UTJGaakRfun4xyd6HPU5VtdoJKuazB93LlRTwNzjgzJGj31TmA3lE8Pb+sv39BUtBK1di62+1ewbvsV8sycpPl3avqrN3msAAP79dnE5fpR3ixTyuyc9AOV7nj8NtZy4x/qzrh4zXwTTufnOt3UCbitTfjPqJUahvQnLcNKJR9dZOwhq+ITSvgneGoqGV6us9EKZUaGn9i1WP6sVgYMysrfp4cGaWNMh2irU9AFDkUeHbpIY+rdMfKw3p3BbBqWzPpbGrXUTwps/SyJg5B4mM18oTnUYl334J9NRGrzBh9GVd5h6iVG7OcenoJIkINhysSNacXDBtch2v7TSedUbghT2xF4pUXHfNdXoPBt8Izk/a1r/2wy8M/dTuxFgQZxhgn9uVOE/19bqYxFVDOIziuU/SS5mN5MNojcewUbR+6Jdi3+KYkXUZ1FZO1uzoKh4VDesY4Zw4IAovHmKkz+YvQNgFYNyuzfNBrH0awKjb1e8tMJAm/QlZLgY2hZZFgPMdfYYZlOQ4QZz4uYwfxinowfzRDWnFILHNWyFm4DjXBb8qOhwRr51/iu3cc0bdh8mnj0OthUKluJr2Wr2qixmbqRYV5X0pqBvVqnkuLsFOua/PSutAkFYS2vxnuc2jfyjiFtv3jl6B45kglVBDiJ+kf+qj3nMjJsX68nP134NgfdX/GG9XShOj4CZ32/S0JfFr9c8ZCIwJp9x8G8fMITVE3pAiwghfDvVvcM8n4A9Ux1VY62NdhWD8DqUUU0LBsP14/VIua3vUalf7Yq71UWG4l+9vS7ph+WNlXyje+UKe77xYoKsf/9Yj+B/WMiUlHAZTQQsFuxG7Tz1Tbids6ikrrYqYNWGwtMXJo6j9/Dsh2ct+28MW0DfwjFjYkWA0di8Wl+bYytanS23LmDAK+r9R829epTMwSLb/eivJZIdGp6zS7/fQWNQBB61yufxC9m3RVJFJ+NIRS9qAgOgCvqmWcGN43FLBeiiXNt2SLMgww8JT+KRj5XhZOIEkA3HUiHvD5WSjcVPjwpgRKY1zXXQhvhOd9tw0qbdF10AQrtIWbKQcymyohXRlokm+Y5CRd2tsGh/IeWLbadhW3K3gvBhHJ0nz8T4xSXspPI0HglBZjQ9WB3M6vburi4S+ATTE0BUE04xvn+QETDgOO6gWFAMS3+TIp9kPUL3A2BFC6xTNbtWJhJUWPjnIOZX5v0Ae/iCXwoei8PKq/fEzGmLu11oS2YoWVENC6Je+9HV0xwbTZHUEjXl3qruQL7sYVtV53LVINKKwGkUKqoBzKzg1Hkzx0GnNu/zDn19F6mcQ4qP9GfXzBppVOy28+FOxE5jiYklD6wODqjIE74Ls+mJlMJaMYjUo94xeXFWRzFDe96A9a5qC9Ac1KXi1cIyXvubRxBRBoOulS3cqdgYQZWm+u2a545MKmtL9ofRi7hskVWVl7PRdp08TdnKNfSIR+qoNGO2cAcBsKrdMGHLZ22nj8kDX5LtH0UrjrAQGxJe+S42kkXi6hz4IAZB95WoZjaPQUXwJKWRNDm1rOuq9mJc0k6LHUvZfNZxtx1pS10gmqjWHuSZPrgwYPWo1hixWG9ylzber6uYR7s6OfRMfkeQonepcMWdJe1JMjmwzfD+ruD/3GTHYepXD5KN1cLdGLzbZArX1WzzqeNh9m4eR+lEmKt8M5c2qXevS+2jP2X8exS71h5rwdhjqEImUKhXA/B17viE3zv5zBY2YUpusXLFYhzml3Gttrx1nta+VmIOVUpILeyFnKYPVSCh/AAZnxvM9DL6kCV5UEfmZgQJkqb+o/FCi360oWdSHaoE8Ty3afIke1lf5/vo6QiH+14aRpNWnxYBahbECMWWNtYkaAcLFIM/gwxDpruCe7YRnAphSjcJUnCsIqcUgnoN7/4cuEIqm30gMiHZrSF2T/ru9j2Qtt9NpFSJ2Y5wTmBzTTyBxJ/xLUU/ooiWPItr0awu3MYWexFG/JpFl4ZOwQyPeCKiCx43fA91ttBN/LTpy/NUrRS/zVXJhRDW3ZrezI2Pzh9fTPf7SCYZQ3nrZZpP/K2oqdMQsOTCJa9L7/ysWdO/VCNmLW8f7Lt0nve/Mj7n+01PU72T+wIO6o1iiBVg4DIrj3yWj/BuNkMkM4j3rtBMHgS9fKGOS6/9GcWXEDYoMlco0J9kJpNNY4wsVvsvQ05JuBTBA13+mO5Lz48X3tOHU4F3ms7W/htj5ymMh30+AN2Y9/CWPEv3tH2p1ziVeqvC/JhpMiXn4rhCAS38WS2R+eLzrXZn4f9H8y5/BDa9dJmRBZ9iiplI8XYYmack/iVphYok/x7ko8XDqrQfDfxoH+XNnnInACl8yh1YwXX01SeeI4AyuLbBa91TenAWEPdhj9Fr/h6RXxxAXZGjhTEWW0GE7kFxvJFinQRJ190E7Fa7ZGe97wkkzJAkQFG1QruG+owjZOVKJ/i1/3e+4d3kZoc4HOTr3CuWv6N6HQlckh/VrfN+zL48rPK0i0BX0ItKiVgOLujt4Bo2ZJHDi6/ZJNljBvNfNk7PHKPOzmGOsnzBOtoBFfwb46o/73W9eIlQ1PbYP+IcufJJXUhtlWjO8S921WRLQMfJ6uWX/7AvP1mvrxzbRunwVsI2v0mmHwsE+Q5eiVW3eztBeaYkGLPrqkPVYZn4VdtjFMRZeR/u63iTV0P9DpncbjV1cCTwtPf//eeXYDbHZBaElRBdzPJNrFksNf/mYtgbN+IGCyOUzVCMNUsZ4fZ11m1WDNXAvQoWV25q7JQdjtq5UHgNeeN/5vBs9rTb3NNym+aXMIK6ETpmsCmldw0SkM/PBuE3ra0mxAj6H+UUDX6E/uke+Q3itxwjaHw/4YdbPrgsKgQjWxfvSV8bDD7qAGHKItcO5jDvdX3Q36S+Fea4L/49VMrah6Gj6eNghSdxJLRrOYW9ARSfeaHWqZsU7SwwT32xnKu7xV3Qt8XDCNJ+OL1gOXuqM9ryzDtrjvqY3qKTVxxvXmG1VXnmneK3n1GQBsUrcMDtXVWUG+SA6g2olxu+jBSk7RfjRe8kT6mGMSyvACy3iExKl0o8lhsZNedXyBckMKbHeun39APgNnlUumEUi48KeiopcWFVx90PkbDJvXyVS2VSCIuKGZbsvZDo4r+hj91eLWq91zDFvUtZuqfEiW1DCn5zBVREJ7zGrpSLK9Tva/5GYBtaCpz6LGP+FUYlkHPODI13VENgS7P5SbfnKRt6t3704ZFITGAv4f04k12mbzIp621S2evTK5NV9qzIy/6AFrVs5RPcB6C/6uwXgqVle4WCCWLfoQ1m+ZONfy91piCaxYmSutN3DBV/T+2pO2JLCQeO5MiUclTcNDQJfVtfRY4w+bqASTvq6+DePxWfa8Tc2qztHNPsSSWC63u9pAZZS3tFYBANFCSbFOylnQGitLm7m488U2PTUINnHy3+LPitGO/BFtMXsHW2CRVmCcti0naEAUWpIWwB6Gct+ArOrCcptc0nJa2qvld/mNY+E+XuIoQEhF2BBuqv7p247AaPLWBQDhB6r7XwnXGogpQWJ2z8ftH9wrLw9Ql4AKKzjEaR+nbU/+v/x2tmrrv0Nh8u64HsszOmHJxGZlfRr8vAS+rhzIiXJ28BhDn7Rqa5UZVj9tprWJYAO5o/icjbugWmUfyUmyerHfZnjNhgShIiNWKUhvN4n35xN5uuDR8XDTtiV3hIKqg3I3GUvqdc2yYrpeuPN36kPeVIeYC2KBDxSR94Dgt2MWgLw/47m+TKin5x+/mAhAEQh4A+1iMXyrCliHiV/hP4DEi9gJE4NRb4ju1PGXcFHTroEQ2MJ8tqnWLaIo4/1YpKiT7EO6a/ycxk/NWSHmBdgXkZNZMU2OzvTX8ItQ5jtauqzjdr5ZXDa3qZ3614M7SQpIN9VfvF1Z+yBSisJwR6IAilJmqjWW7NuVIeYd2sQ2k1WLeP3YFxWrumtvk3XLF7wSwwoH4Zu1dd7hkGV5Ch/7LTwoB0LFyn8dGN62Z1Y5oJutwayTSm7jhplEclHA7yu25jm/LA1HcEjAgVJCLnZfrRvqS3T5ygzaMl2pZWCsOOv+VpgPQdjOwRUi17fq/yJBjMF7lmxq1HYWjOaSsxT/fy0+J8DJ59sWM8vjsoozHIFJZZNCNZ4fppQyKUyhLHJn2Z8ldt/MErjwN/sDFCpxm8xVuiDpWIvN9ay0yCP4dGBQgXO847w3UWyx2n/pslAgKSxcsd/uuenABJ7Pi6++1MLejzhDliEWueloXgiJn2f6sQ7lGoaXYRcAek0VloJDNqI7po+hZP70/xLzqJsUR4spjRSUgRIWq3v9S2ercMTkBEBpeoHfrYa8ZZgdpIkHcEllS7MHIVYzjZIfE5o5nwKEl08uQUlmN8AR5SM+0E7hMCVZv54GtddBVRvKH5yqAAGZKyhgLsbbHDoKbUUgjf7F1j170qKOeRG5yjWaBwCOMOj6VrJGnWzKoIanj0wywYlCxlzPb1X85WYrPccHbUzKYUfxTXxyyhQp2IdQpUcDp6k4LGcXt9V9mVjrWAIrPTJdEhbMGOrsh//9bP5oRJR2DlQhpxQwidlCR6rnrvJ5XD2dt3SrvWkqXNhIdvqtVgJgmuOlKv/41M4aq7CTQUAPWV1xOlNQr4TweZyITt/rOvqlklrDz7/XHHdNVsePZQsygrbESv5RxliRtQKhQJfw63bD/Cr4RbYgCzmJye7rT3kTKKczR5RgenNPs/Vx629aBdchSfVYURBwLQBoWKYr2uAcpPCBZccWcdZxEbOqUmp57dS0Fe9UVV5X1Wboj9nvUsVAARNC7VjucgUgV+gYqBU1MUr0R4m5HsJLbgC/Tt1NpC0GmoFkTFfFcXplViFA1zNcAeptjNjA/Zqg33dEaGE2Jj9Xj+rcHLsCaqHkIN8vvJ7oA11fnfz5oolGf6kRCjy0UkSVwAx9RD4Zl4Uz1c5ZhdSMXnquXKd/nQC6kuxQZhgbKW4BejzRELHa/cywvpA2366PgSIDVYUGrQnpGQMFaiS319ibjCiuoRabMyYHI9b7bBHwHsS/7JXaq17jGIJUp24TPSZyzP203V0UKBrI9A1vN6BeOzXax7UyOXyaVgXNWim6W/c2BZwNmyndmnn97fWyB7bIjmoYYB7RL3gl/iS5GumY+8OpjMFiwv4xqccFPP1xkQgP/miYjMhLMFtLlLq3KlYXzkwreGmdcYddOYw+8rtK6Mf+qdF8Pa1lN1GVxTaf6EcdfqVgypkO7QicCWwlAct/hKaZIHEM60CVvsqvvYdwe0GntIIbBB0Z7iBN7qsNrV+rASzlVoJ7Pvl9cUQwBZ8fA6iSmjf7ypwU5xJWOYDHU9PYMBd3wbpH6RYZ19yIZSCjnvHUvqFLUgTfiA6DkPbuz7Hw0V/7bPOq+YfdfmLmGX2tWi5+seRXNsk7SIjROAHtVlNIUsY6Kkil+VRUBOBjSJKyOnDBnBA74J9/a56fqKTNF5300Dy1ORvhFTiMaYkAWInPdcBLmihoz5aWbaJYBSZCb/Ur98Q+2lH+E2QX7NCZVMOkT4RaQu0QR+j8kbLGE6JMuWk1pUfmNU2QldV0LgQsispFrHSw+/DpFgeWaXiZJ7M/wNz+ztgFqbohKtFum53DrNrA0RY89aw2HUB1p0tWV6RnlopLltsptFZVsSqTc/l9efjFScu2igdDg4wK4hBrrEAHgyEQanTZsOwXHbRRPtwqXr0h1kUrlRCPtjCWw7Cx4rmMkrFVwFrEl+N0xAiEEM/76515Gxo2Q9oFpZQeqn+0itSHWQW031pE6ub3SJRu9D+HqGoEFcKMRV/BuZV4CKZImpVDwBRAWbxutyMGvyNWfrQrpESPKMVdgEGxttMxoBVztuo48VfpzEDVsCmDbmXy+pCCACqJETEy/sUttencqxY9QOFIBcDzRXLozoangbo+ESro22cPYe3PC/1gS5OaHDdU3R/WZtU68YnAkC7qTKmBihaxrwMylTF1430PBOV10ZT9a1XKG8Zd0d2U+TG9m4VrbA0Dt/yX8qkMChLW6sUhi/OuhjvplegsBNyXEF/8Z5YbBWQHvHuY8z4RBVFrc41i4UudT015rnqCuRtj0h6bKm5Iemx9IBihRaB7GVC0MeueJxvCSm20+DlukMhtLA0ZwY+g9kUTI4C90aSYtwx9bx2BuAV41xDAXt8XgYeB+dJCkmo3JP4ybSrqOFNynzoVK0Lfbcmz5DNHMYTzHuztFpWNsnOddGqQTMb1XIU0Mrr/JhUfSbhz5GJRFFPcnzYUX+uxmbSxDzsPTrYvMmqJU531eNV71PGQLRRmOSgNcUt03i/WCmH4RmWo4rpdu6a45w4PtcbZPGe489a7MxP+fFGxlcl5xk2m77gU0CGWDHBnsgGUoK5TpVWQFTexr2rjC4e5Hzwse/uxDNvZCPgVDqf1WrHd/rEXE/aP+X7gOpaf3eFCOdgVKwdxf0SDMWM4PQBwwzwrMml+RPbR0pdj76yYeaR8LhkGmBt7P3To8DynPOaXDyZ7K9TN3lYOvL9/o5JC1RYi9mTNxY3QiAIbV5T3nyFol/97PUvA+Gpfc2Dyy5pS+rz9HzV31gVr66e/Uq/frbg86tuqcZttvx4OsEOgutxo6tNK9U8rg7bHBKplBm7GqpoP6kHXp8mNGnOwJWQjQ8TPvhOjyl4WdWB7IteYg+XRwLValuwV6SinvamC8Fixqsu+YoRGplJM2TNfb42/QjkW4SecgSCpcJOdyPQHcJse+fnzcszr5+Iw/Mg2KBFtwy93ATj9jjkfb3LVRkuqu4uqJZMVrqcxFtSje45FfWd/x5t/OqMKWUOofO1s1Hc7GjJtABMcpznTUdtdMS24UDl2BCIcIIW4APzWEj0T2gYAANwgL/qvd9+U7uQWkADvNo1uTb6fXWkhWTynflT4kMgOEdSYSIThXu3iek0Ccgv8S+517QOIAmaISjpi/oeeMmkwuTvsogFqithf7D5s49IxCywh6bvrIwBsY+gpPk7AAAAAAAAA==" class="logo me-2" onerror="this.style.display='none'">
+ TATA BOGA
+</a>
+
+    <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+      ☰
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Visi Misi</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Data Siswa</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Jurusan
+          </a>
+
+          <ul class="dropdown-menu dropdown-menu-end">
+
+            <li><a class="dropdown-item d-flex align-items-center" href="jurusan_pplg.html">💻 <span class="ms-2">RPL</span></a></li>
+            <li><a class="dropdown-item d-flex align-items-center" href="jurusan_tjkt.html">🌐 <span class="ms-2">TKJ</span></a></li>
+            <li><a class="dropdown-item d-flex align-items-center" href="jurusan_busana.html">🍜 <span class="ms-2">Kuliner</span></a></li>
+            <li><a class="dropdown-item d-flex align-items-center" href="jurusan_busana.html">👗 <span class="ms-2">Busana</span></a></li>
+            <li><a class="dropdown-item d-flex align-items-center" href="jurusan_busana.html">🔧 <span class="ms-2">Otomotif</span></a></li>
+
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="fw-bold">TATA BOGA </h1>
+  <p>Jurusan yang membekali peserta didik dengan pengetahuan, keterampilan, dan sikap unggul.</p>
+</section>
+
+<!-- CONTENT -->
+<div class="container mt-4">
+  <div class="row g-4">
+
+    <!-- KIRI -->
+    <div class="col-lg-8">
+      <div class="card p-4 card-custom">
+        <h4 class="fw-bold">Membangun Masa Depan Melalui kuliner</h4>
+        <p>
+          Jurusan Tata Boga adalah program studi yang berfokus pada seni memasak dan manajemen kuliner.Di jurusan ini, mahasiswa mempelajari berbagai teknik memasak, mulai dari menggoreng, memanggang, hingga mengolah makanan dengan metode lain. Selain itu, mereka juga diajarkan keterampilan dalam penyajian makanan yang menarik.
+        </p>
+
+        <div class="row mt-4">
+          <div class="col-md-6">
+            <h6>🍜 koki</h6>
+            <p>bimbingan langsung dari koki hotel (NodeJS/PHP)</p>
+          </div>
+
+          <div class="col-md-6">
+            <h6> 📚 buku paduan & resep </h6>
+            <p>memasak dengan menggunakan resep</p>
+          </div>
+        </div>
+
+        <hr>
+
+        <h5>Fasilitas Unggulan</h5>
+
+        <div class="d-flex justify-content-between border-bottom py-2">
+          <span>Laboratorium memasak</span>
+          <span class="badge-custom">2 Lab</span>
+        </div>
+
+        <div class="d-flex justify-content-between border-bottom py-2">
+          <span> Alat dan perabotan lengkap  </span>
+          <span class="badge-custom">Full paduan,resep,& bimbingan</span>
+        </div>
+
+        <div class="d-flex justify-content-between py-2">
+          <span>Sertifikasi Industri</span>
+          <span class="badge-custom">Voucher</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- KANAN -->
+    <div class="col-lg-4">
+      <div class="card p-3 sidebar mb-3">
+        <h5>Status Pendaftaran</h5>
+        <p>Kuota Terisi</p>
+
+        <div class="progress mb-3">
+          <div class="progress-bar" style="width:90%">60%</div>
+        </div>
+
+      <a href="daftar.html" class="btn btn-primary w-100 mb-2">DAFTAR SEKARANG</a>
+<a href="sistem_manajemen.html" class="btn btn-light w-100">Kembali</a>
+      </div>
+
+      <div class="card sidebar">
+        <img src="https://i.pinimg.com/736x/49/75/74/49757460e6e0e5e7f750c26b3bd4483f.jpg" class="img-fluid rounded-top">
+        <div class="p-3">
+          <p>"Belajar di SMK NEGERI TENGARAN membuka wawasan saya."</p>
+          <b>- lutfi, Alumni 2024</b>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 SMK NEGERI TENGARAN. Seluruh Hak Cipta Dilindungi.
+</footer>
+
+<!-- Bootstrap JS (WAJIB agar dropdown jalan) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
